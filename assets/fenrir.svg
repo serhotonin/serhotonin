@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-labelledby="t d">
+  <title id="t">Fenrir</title>
+  <desc id="d">Fenrir: Fast Endpoint Neutralization and Response, Isolation, Recovery. Open-source endpoint protection and response in Go. Planning stage.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0e13"/>
+      <stop offset="1" stop-color="#14202c"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2ee6a6" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#4aa3ff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#2ee6a6" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#4aa3ff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#4aa3ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono','Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace; }
+    .L { font-size: 64px; font-weight: 800; fill: #ffffff; text-anchor: middle; }
+    .w { font-size: 14px; fill: #7ef0c4; text-anchor: middle; font-weight: 700; letter-spacing: 1px; }
+    .tag { font-size: 13px; fill: #ffcf70; }
+    .foot { font-size: 13px; fill: #7f93a5; }
+    .head { font-size: 13px; fill: #7f93a5; letter-spacing: 3px; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px) } }
+    @keyframes breathe { 0%, 100% { opacity: .55 } 50% { opacity: 1 } }
+    .g { animation: rise .6s ease-out both }
+    .g1 { animation-delay: .1s } .g2 { animation-delay: .3s } .g3 { animation-delay: .5s }
+    .g4 { animation-delay: .7s } .g5 { animation-delay: .9s } .g6 { animation-delay: 1.1s }
+    .glow { animation: breathe 4s ease-in-out infinite }
+    .fade { animation: rise .8s 1.5s both }
+  </style>
+
+  <rect x="1" y="1" width="998" height="248" rx="18" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect class="glow" x="1" y="1" width="998" height="248" rx="18" fill="url(#glow)"/>
+
+  <text x="40" y="46" class="head">PROJECT · FENRIR</text>
+  <g class="fade">
+    <rect x="814" y="28" width="146" height="26" rx="13" fill="#2b2210" stroke="#6b5420"/>
+    <text x="887" y="46" text-anchor="middle" class="tag">● planning stage</text>
+  </g>
+
+  <g>
+    <g class="g g1"><text class="L" x="117" y="130">F</text><text class="w" x="117" y="162">Fast</text></g>
+    <g class="g g2"><text class="L" x="270" y="130">E</text><text class="w" x="270" y="162">Endpoint</text></g>
+    <g class="g g3"><text class="L" x="423" y="130">N</text><text class="w" x="423" y="162">Neutralization</text></g>
+    <g class="g g4"><text class="L" x="576" y="130">R</text><text class="w" x="576" y="162">Response</text></g>
+    <g class="g g5"><text class="L" x="729" y="130">I</text><text class="w" x="729" y="162">Isolation</text></g>
+    <g class="g g6"><text class="L" x="882" y="130">R</text><text class="w" x="882" y="162">Recovery</text></g>
+  </g>
+
+  <g class="fade">
+    <path d="M40 190H960" stroke="#223445"/>
+    <text x="40" y="222" class="foot">Open-source, cross-platform endpoint protection &amp; response  ·  Go  ·  YARA  ·  Terraform</text>
+  </g>
+</svg>
