@@ -1,54 +1,96 @@
-<h1 align="center">Hi 👋, I'm Serhat</h1>
-
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=serhotonin">
-    <img src="https://komarev.com/ghpvc/?username=serhotonin&label=Profile%20views&color=00FFFF&style=flat-square" alt="serhotonin's profile views" />
-  </a>
-</p>
-
-
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0064F7&width=435&lines=YTU+Student;Blue+Team;DevSecOps" alt="Typing SVG" /></a>
-
-
----
-
-- 🔭 **Building:** [AETHER](https://github.com/serhotonin/AETHER) — Autonomous Endpoint Threat Hunter and Event Recorder, written in Go.
-- ☁️ **Learning:** Deepening expertise in AWS and GCP, with a focus on cloud-native security posture.
-- 🤝 **Collaborating on:** Cybersecurity projects, CTFs, blue team exercises, and cloud security scenarios.
-- 💬 **Ask me about:** Python, Go, Wireshark, and Volatility.
-- 🏆 **Goal:** Working toward GCP Professional Cloud Security Engineer certification, with a long-term focus on cloud incident response.
-- 📫 **Reach me:** [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/serhathaciogullari)
-
----
-
-### 🛠️ Tech Stack & Arsenal
-
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,golang,linux,bash,gcp,aws,git,github,md" />
-  <br>
-  <img src="https://skillicons.dev/icons?i=kali,docker" />
+
+<img src="./assets/header.svg" alt="Serhat Hacıoğulları: Cloud Security, DevSecOps, CTF Infrastructure, Blue Team" width="100%">
+
+<br>
+
+<a href="https://serhotonin.dev"><img src="https://img.shields.io/badge/serhotonin.dev-portfolio%20%26%20blog-2ee6a6?style=for-the-badge&logo=cloudflare&logoColor=black" alt="serhotonin.dev"></a>
+<a href="https://www.linkedin.com/in/serhathaciogullari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://tryhackme.com/p/Serhotonin"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
+<a href="mailto:contact@serhotonin.dev"><img src="https://img.shields.io/badge/contact%40serhotonin.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+
 </div>
 
----
+<br>
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/serhotonin">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=serhotonin&cache_seconds=7200&layout=compact&theme=tokyonight&border_radius=10" alt="serhotonin's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=serhotonin&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="serhotonin's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=serhotonin&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="'s GitHub Trophies" />
-</p>
+## 👋 Hi, I'm Serhat
 
+I'm a student at **Yıldız Technical University** in Istanbul, focused on **cloud security, DevSecOps and CTF infrastructure**. I like building the environments where security gets practiced: live competition platforms, detection labs, and the cloud setups behind them. Then I write down what I learned.
 
-## 🛠️ Languages & Tools
-<p align="center">
-  <a href="https://github.com/serhotonin">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=serhotonin&langs_count=8&layout=compact&theme=tokyonight&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
+My home base is **[serhotonin.dev](https://serhotonin.dev)**. It has my CV, my projects and a technical blog, in Turkish and English.
 
+> 🇹🇷 *Merhaba! Bulut güvenliği, DevSecOps ve CTF altyapıları üzerine çalışıyorum. Portfolyom ve teknik blogum [serhotonin.dev](https://serhotonin.dev) adresinde.*
 
+<img src="./assets/divider.svg" alt="" width="100%">
 
+## 🔭 Right now
+
+| | |
+|---|---|
+| 🐺 **Building** | **[Fenrir](https://github.com/serhotonin/FENRIR)**, an open-source endpoint protection and response project in Go. Planning stage, built piece by piece. |
+| ☁️ **Learning** | AWS and GCP, with a focus on cloud-native security posture and, long term, cloud incident response |
+| 🎓 **Training** | Türkiye's national **Siber Vatan** cyber security program |
+| 🏆 **Working toward** | GCP Professional Cloud Security Engineer |
+| 🤝 **Open to** | Cybersecurity and cloud projects, CTFs, blue team exercises |
+
+<br>
+
+<a href="https://github.com/serhotonin/FENRIR"><img src="./assets/fenrir.svg" alt="Fenrir: Fast Endpoint Neutralization and Response, Isolation, Recovery" width="100%"></a>
+
+<img src="./assets/divider.svg" alt="" width="100%">
+
+## 🧭 Experience & community
+
+| When | Where | What I do |
+|---|---|---|
+| Nov 2026 → now | **Siber Vatan** | Trainee in Türkiye's national cyber security talent program |
+| Nov 2025 → now | **GDG on Campus YTU** | Core team member |
+| Dec 2025 → May 2026 | **SKY LAB** (YTÜ Computer Science Club) | DevOps team member and CTF question writer for SKYDAYS CTF. I built the competition infrastructure and deployed containerized challenges to the live event. |
+| Nov 2025 → May 2026 | **SKY-SEC** Cyber Security Team | Technical team member |
+
+**🏅 HTB University CTF** with the SKYSEC team: **75th of 1014 worldwide, 2nd in Türkiye.**
+
+<img src="./assets/divider.svg" alt="" width="100%">
+
+## 🛠️ Projects
+
+| Project | What it is |
+|---|---|
+| 🐺 [**Fenrir**](https://github.com/serhotonin/FENRIR) | Open-source endpoint protection and response in Go: YARA scanning, behavioral telemetry, automated isolation and recovery *(planning)* |
+| 🔎 [**LogHound**](https://github.com/serhotonin/LogHound) | Python CLI that parses Linux `auth.log` and flags possible brute-force attacks by failed logins per source IP |
+| 🚩 [**ctf-questions**](https://github.com/serhotonin/ctf-questions) | Challenges I wrote for SKYDAYS CTF '26: an AWS and Kubernetes cloud security scenario and a PCAP/OSINT forensics challenge, with write-ups |
+| 🧪 [**KURCALA-LABS**](https://github.com/serhotonin/KURCALA-LABS) | Interactive digital science lab for grades 5-8, built with React, TypeScript and Node.js |
+| 📓 [**DevOps-Notes**](https://github.com/serhotonin/DevOps-Notes) | Personal DevOps notes and how-to guides |
+
+<img src="./assets/divider.svg" alt="" width="100%">
+
+## ✍️ Latest from the blog
+
+Every post is available in Turkish and English at **[serhotonin.dev/blog](https://serhotonin.dev/en/blog)**.
+
+- **[Wazuh SIEM Deployment, RDP Brute Force Simulation, and Threat Hunting](https://serhotonin.dev/en/blog/wazuh-siem-kurulum-ve-tehdit-avciligi)** <sub>· SIEM &amp; SOC · Dec 2026</sub>
+- **[Mirror Traffic, SPAN/TAP Architecture, and Network Analysis with Wireshark](https://serhotonin.dev/en/blog/mirror-trafik-ve-analizi)** <sub>· Network Security · Dec 2026</sub>
+
+<img src="./assets/divider.svg" alt="" width="100%">
+
+## 🧰 Toolbox
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=go,python,ts,react,nodejs,bash,powershell&perline=7" alt="Languages: Go, Python, TypeScript, React, Node.js, Bash, PowerShell">
+<br>
+<img src="https://skillicons.dev/icons?i=linux,kali,docker,kubernetes,terraform,aws,gcp&perline=7" alt="Platforms and cloud: Linux, Kali, Docker, Kubernetes, Terraform, AWS, GCP">
+<br>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,cloudflare&perline=7" alt="Workflow: Git, GitHub, GitHub Actions, Cloudflare">
+
+</div>
+
+**Security tooling:** Wazuh · Wireshark · Nmap · Volatility · Sigma and YARA *(learning)*
+
+<br>
+
+<div align="center">
+
+<sub>📍 Istanbul, Türkiye &nbsp;·&nbsp; 🌐 <a href="https://serhotonin.dev">serhotonin.dev</a></sub>
+
+</div>
