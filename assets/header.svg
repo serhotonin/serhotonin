@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" role="img" aria-labelledby="t d">
+  <title id="t">Serhat Hacıoğulları</title>
+  <desc id="d">Terminal-style banner: Cloud Security, DevSecOps, CTF Infrastructure, Blue Team. Istanbul, Türkiye.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0e13"/>
+      <stop offset="1" stop-color="#101c27"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#7ef0c4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#2ee6a6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#2ee6a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <clipPath id="c1"><rect class="r1" x="70" y="84" width="260" height="34"/></clipPath>
+    <clipPath id="c2"><rect class="r2" x="70" y="122" width="700" height="52"/></clipPath>
+    <clipPath id="c3"><rect class="r3" x="70" y="182" width="320" height="34"/></clipPath>
+    <clipPath id="c4"><rect class="r4" x="70" y="222" width="860" height="30"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'JetBrains Mono','Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace; }
+    .prompt { fill: #2ee6a6; font-size: 20px; font-weight: 700; }
+    .cmd { fill: #d7e3ee; font-size: 20px; }
+    .nm { font-size: 38px; font-weight: 800; fill: url(#name); }
+    .focus { font-size: 19px; fill: #7ef0c4; }
+    .dim { fill: #6b7f90; font-size: 13px; }
+    .pill { font-size: 12.5px; fill: #cfe9dc; }
+    @keyframes w1 { from { width: 0 } }
+    @keyframes w2 { from { width: 0 } }
+    @keyframes w3 { from { width: 0 } }
+    @keyframes w4 { from { width: 0 } }
+    @keyframes blink { 0%, 49% { opacity: 1 } 50%, 100% { opacity: 0 } }
+    @keyframes pulse { 0%, 100% { opacity: 1; r: 4 } 50% { opacity: .35; r: 6 } }
+    @keyframes fadein { from { opacity: 0 } }
+    .r1 { animation: w1 .7s steps(6) .4s both }
+    .r2 { animation: w2 1s steps(19) 1.2s both }
+    .r3 { animation: w3 .9s steps(13) 2.5s both }
+    .r4 { animation: w4 1.8s steps(59) 3.5s both }
+    .p2 { animation: fadein .01s 2.4s both }
+    .p3 { animation: fadein .01s 5.4s both }
+    .cur { animation: blink 1s steps(1) infinite; }
+    .dot { animation: pulse 2s ease-in-out infinite; }
+    .pillbox { animation: fadein .6s 1s both }
+  </style>
+
+  <rect width="1000" height="330" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="330" rx="18" fill="url(#grid)"/>
+  <rect width="1000" height="330" rx="18" fill="url(#glow)"/>
+
+  <!-- window -->
+  <rect x="40" y="24" width="920" height="282" rx="12" fill="#0b1118" stroke="#1d2b38"/>
+  <path d="M40 36a12 12 0 0 1 12-12h896a12 12 0 0 1 12 12v26H40z" fill="#111c27"/>
+  <circle cx="66" cy="43" r="6" fill="#ff5f57"/>
+  <circle cx="88" cy="43" r="6" fill="#febc2e"/>
+  <circle cx="110" cy="43" r="6" fill="#28c840"/>
+  <text x="500" y="48" text-anchor="middle" class="dim">serhat@serhotonin.dev: ~</text>
+
+  <!-- status pill -->
+  <g class="pillbox">
+    <rect x="636" y="82" width="294" height="30" rx="15" fill="#0f2a22" stroke="#1d5a45"/>
+    <circle class="dot" cx="658" cy="97" r="4" fill="#2ee6a6"/>
+    <text x="674" y="102" class="pill">open to cloud &amp; security projects</text>
+  </g>
+
+  <!-- line 1 -->
+  <g clip-path="url(#c1)">
+    <text x="72" y="108"><tspan class="prompt">$ </tspan><tspan class="cmd">whoami</tspan></text>
+  </g>
+
+  <!-- line 2 -->
+  <g clip-path="url(#c2)">
+    <text x="72" y="162" class="nm">Serhat Hacıoğulları</text>
+  </g>
+
+  <!-- line 3 -->
+  <g class="p2" clip-path="url(#c3)">
+    <text x="72" y="206"><tspan class="prompt">$ </tspan><tspan class="cmd">cat focus.txt</tspan></text>
+  </g>
+
+  <!-- line 4 -->
+  <g clip-path="url(#c4)">
+    <text x="72" y="244" class="focus">Cloud Security · DevSecOps · CTF Infrastructure · Blue Team</text>
+  </g>
+
+  <!-- line 5: prompt + cursor -->
+  <g class="p3">
+    <text x="72" y="288"><tspan class="prompt">$ </tspan></text>
+    <rect class="cur" x="96" y="272" width="11" height="20" fill="#2ee6a6"/>
+    <text x="928" y="288" text-anchor="end" class="dim">İstanbul, Türkiye · YTÜ</text>
+  </g>
+</svg>
